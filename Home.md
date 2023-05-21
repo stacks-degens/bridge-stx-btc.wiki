@@ -37,5 +37,6 @@ Bridge using Magic Bridge + AlexGo wrapper smart contracts to be used by both mi
 - local magic bridge contract 
   - swap BTC <-> xBTC
 
-
+### Notion development link
+https://www.notion.so/stacksdegens/Bridge-swap-dc7b755790ab4646ab38483b62ede2c1?pvs=4
 
