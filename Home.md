@@ -9,7 +9,7 @@ Bridge using Magic Bridge + AlexGo wrapper smart contracts to be used by both mi
   - would use directly the call from the coordinator mining code ( call the Smart Contract to swap STX to xBTC and then to BTC )
 
 #### AlexGo Links 
-- Creatign a trading pool - https://docs.alexgo.io/trading-lending-and-borrowing/trading-pool#pool-creation
+- Creating a trading pool - https://docs.alexgo.io/trading-lending-and-borrowing/trading-pool#pool-creation
 - AlexGo swap mainnet working -  https://explorer.hiro.so/txid/SP2FGK1JPBZ25SXCV7Y3F9B5RTW9EB5R4VVQPB0SC.proper-lavender-crayfish?chain=mainnet
 - AlexGo sandbox example parameterized for read-only call - https://app.alexlab.co/_sandbox?contract=swap-helper-v1-03&function=get-helper&args_token-x=SP3K8BC0PPEVCV7NZ6QSRWPQ2JE9E5B6N3PA0KBR9.token-wbtc&args_token-y=SP3K8BC0PPEVCV7NZ6QSRWPQ2JE9E5B6N3PA0KBR9.token-wstx&args_dx=1000 
 
